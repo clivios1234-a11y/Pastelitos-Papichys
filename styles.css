@@ -21,3 +21,22 @@
 @media(max-width:620px){.shell,.hero-inner{width:calc(100% - 42px)}.section-pad{padding:82px 0}.header-inner{min-height:81px;gap:10px}.brand-icon{width:40px;height:40px}.brand-icon svg{width:34px;height:34px}.brand-type strong{font-size:1.18rem}.brand-type small{font-size:.4rem;letter-spacing:.12em;margin-top:6px}.header-actions{gap:8px}.language-switch{font-size:.68rem}.lang-button{padding:8px 3px}.hero{min-height:740px;min-height:100svh;max-height:980px}.hero-media{inset:-4% -62% -4% -14%;background-position:62% 50%}.hero-video{object-position:66% center}.hero-shade{background:linear-gradient(90deg,rgba(28,9,8,.89),rgba(32,12,9,.49) 75%,rgba(31,11,7,.34)),linear-gradient(0deg,rgba(30,10,8,.6),transparent 30%,rgba(18,5,4,.18))}.hero-inner{padding-top:125px;padding-bottom:145px}.hero-kicker{margin-bottom:25px;font-size:.56rem}.hero h1{font-size:clamp(3.55rem,13.5vw,5.3rem);white-space:normal;line-height:.96;letter-spacing:-.077em}.hero h1 em{letter-spacing:-.087em}.hero-description{font-size:.98rem;line-height:1.65;max-width:345px;margin:24px 0 27px}.hero-buttons{gap:10px}.button{font-size:.76rem;padding:16px 18px;min-height:52px;gap:18px}.hero-stamp{right:-3%;bottom:77px;width:95px}.hero-bottom{bottom:23px;font-size:.52rem;letter-spacing:.08em}.hero-bottom>span:first-child{display:none}.scroll-indicator{margin-right:auto}.scroll-line{width:22px}.ticker{padding:11px 0}.ticker-track span{font-size:.99rem}.display{font-size:clamp(3.25rem,12vw,5.4rem)}.story-intro{font-size:1.09rem}.story-side-tag{width:100px;height:100px;bottom:70px;left:-19px}.story-visual{padding-right:16px}.story-photo-wrap{box-shadow:12px 12px 0 #e2c19c;aspect-ratio:.90}.bilingual-note{margin-top:28px}.menu-heading{margin-bottom:31px}.menu-toolbar{align-items:flex-start;flex-direction:column;gap:12px;margin-bottom:17px}.menu-filters{width:100%;gap:6px}.filter{padding:10px 13px;font-size:.74rem}.menu-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.dish-card{padding:15px;min-height:285px}.dish-top{min-height:67px}.dish-icon,.dish-icon svg{width:57px;height:57px}.dish-label{font-size:.44rem;line-height:1.4;max-width:56px}.dish-card h3{font-size:clamp(1.15rem,4.5vw,1.55rem);margin-top:14px}.dish-card p{font-size:.70rem;line-height:1.55}.dish-bottom strong{font-size:.97rem}.dish-bottom span{font-size:.54rem}.menu-outro{align-items:start;flex-direction:column;line-height:1.6}.love-title-row{margin-bottom:38px}.quotes-grid{grid-template-columns:1fr}.quote-card:last-child{grid-column:auto}.quote-card{min-height:260px}.quote-card blockquote{font-size:1.65rem}.review-bottom{flex-direction:column;align-items:flex-start;line-height:1.6}.visit-layout{gap:35px}.visit-panel{padding:27px 22px;box-shadow:10px 10px 0 #ebd6b8}.hours>div{font-size:.76rem}.visit-call strong{font-size:1.11rem}.site-footer{padding:65px 0 20px}.footer-top{flex-direction:column;align-items:start;gap:27px;padding-bottom:55px}.footer-top h2{font-size:clamp(4.8rem,16vw,7rem)}.footer-top p{font-size:1.19rem}.footer-bottom{align-items:start;flex-direction:column;gap:23px}.footer-brand{font-size:.69rem}.footer-links{flex-wrap:wrap;gap:15px 22px}}
 @media(max-width:375px){.brand-type strong{font-size:1.07rem}.brand-type small{font-size:.36rem}.hero h1{font-size:3.45rem}.hero-buttons .button{padding:14px 16px}.dish-card{padding:12px}.dish-card h3{font-size:1.06rem}.dish-card p{font-size:.67rem}.filter{font-size:.69rem;padding:9px 11px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}.parallax-layer{transform:none!important}.hero-media{inset:0}.hero-video{display:none}.ticker-track{animation:none}.story-photo-wrap img{transform:none!important}}
+
+/* Keep the homepage picture still */
+.hero-video {
+  display: none !important;
+}
+
+.hero-media {
+  inset: 0 !important;
+  transform: none !important;
+  background: url("assets/hero-poster.jpg")
+    center center / cover no-repeat !important;
+}
+
+/* Keep the picture positioned nicely on phones */
+@media (max-width: 620px) {
+  .hero-media {
+    background-position: 67% center !important;
+  }
+}
